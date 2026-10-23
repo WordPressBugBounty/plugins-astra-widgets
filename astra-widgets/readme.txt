@@ -3,7 +3,7 @@ Contributors: brainstormforce
 Donate link: https://www.paypal.me/BrainstormForce
 Tags: Address widget, Social profile widget, List icon widget, Social media, Add widget
 Requires at least: 4.7
-Tested up to: 6.9
+Tested up to: 7.1
 Requires PHP: 5.2
 Stable tag: 1.2.17
 License: GPLv2 or later
@@ -68,6 +68,12 @@ In your WordPress admin dashboard go to Appearance -> Widgets, drag the Astra : 
 = How to add Social Profiles in a sidebar / header / footer on my website? =
 
 In your WordPress admin dashboard go to Appearance -> Widgets, drag the Astra : Social Profiles into the sidebar / header / footer and start filling the details.
+
+= How can I report a security bug? =
+
+We take plugin security extremely seriously. If you discover a security vulnerability, please report it in a safe and responsible manner.
+
+You can report the issue through our [Bug Bounty Program](https://brainstormforce.com/bug-bounty-program/).
 
 == Installation ==
 1. Upload the plugin files to the `/wp-content/plugins/astra-widgets` directory, or install the plugin through the WordPress plugins screen directly.
